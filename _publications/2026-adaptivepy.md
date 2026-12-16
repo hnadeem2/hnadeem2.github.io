@@ -2,10 +2,11 @@
 title: "AdaptivePy: A unified Python framework for adaptive sampling in molecular dynamics"
 collection: publications
 permalink: /publication/2026-adaptivepy
-date: 2026-08-04
-venue: 'bioRxiv'
-paperurl: 'https://doi.org/10.64898/2026.08.04.742868'
-citation: 'Nadeem, H.†, Kleiman, D. E.†, & Shukla, D. (2026). AdaptivePy: A unified Python framework for adaptive sampling in molecular dynamics. bioRxiv. DOI: 10.64898/2026.08.04.742868'
+date: 2026-11-03
+venue: 'Journal of Chemical Theory and Computation'
+paperurl: 'https://doi.org/10.1021/acs.jctc.6c01596'
+citation: 'Nadeem, H.†, Kleiman, D. E.†, & Shukla, D. (2026). AdaptivePy: A unified Python framework for adaptive sampling in molecular dynamics. Journal of Chemical Theory and Computation, 22(22), 12073-12086.
+DOI: 10.1021/acs.jctc.6c01596'
 ---
 
 Equal contribution.

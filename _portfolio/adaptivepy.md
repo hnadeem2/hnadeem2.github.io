@@ -17,4 +17,4 @@ The installable package provides a unified API for adaptive simulation, configur
 
 **Code:** [github.com/ShuklaGroup/AdaptivePy](https://github.com/ShuklaGroup/AdaptivePy)
 
-**Preprint:** [Nadeem, Kleiman, & Shukla, bioRxiv (2026)](https://doi.org/10.64898/2026.08.04.742868)
+**Paper:** [Nadeem, Kleiman, & Shukla, J. Chem. Theory Comput. (2026)](https://doi.org/10.1021/acs.jctc.6c01596)

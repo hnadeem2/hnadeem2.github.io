@@ -7,7 +7,7 @@ author_profile: false
 
 {% include base_path %}
 
-Selected publications and preprints (7 total; 5 first or co-first author). †Equal contribution.
+Selected publications and preprints (9 total; 6 first or co-first author). †Equal contribution.
 
 {% for post in site.publications reversed %}
   {% include archive-single.html %}

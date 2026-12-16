@@ -2,10 +2,11 @@
 title: "Mapping the sequence preference of the generalist class II lanthipeptide synthetase ProcM by mRNA display"
 collection: publications
 permalink: /publication/2026-procm
-date: 2026-08-19
-venue: 'bioRxiv'
-paperurl: 'https://doi.org/10.64898/2026.08.19.745792'
-citation: 'Ouyang, Y.†, Nadeem, H.†, Goto, Y., Shukla, D., & van der Donk, W. A. (2026). Mapping the sequence preference of the generalist class II lanthipeptide synthetase ProcM by mRNA display. bioRxiv. DOI: 10.64898/2026.08.19.745792'
+date: 2026-10-30
+venue: 'ACS Chemical Biology'
+paperurl: 'https://doi.org/10.1021/acschembio.6c00753'
+citation: 'Ouyang, Y.†, Nadeem, H.†, Goto, Y., Shukla, D., & van der Donk, W. A. (2026). Mapping the sequence preference of the generalist class II lanthipeptide synthetase ProcM by mRNA display. ACS Chemical Biology, 21(11), 3143-3154.
+DOI: 10.1021/acschembio.6c00753'
 ---
 
 Equal contribution.
